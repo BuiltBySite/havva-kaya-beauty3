@@ -1,6 +1,6 @@
-# Havva Kaya Beauty
+# Havva Kaya · Bütünsel Güzellik & Bilinçaltı Dönüşüm
 
-Havva Kaya Beauty için tek dosyalık statik web sitesi (Holistik Realizm · Bütünsel Güzellik & Bilinçaltı Dönüşüm).
+Havva Kaya için tek dosyalık statik web sitesi. Sanat felsefesi: Holistik Realizm.
 
 ## Dosyalar
 - `index.html` – sitenin tamamı (görseller içine gömülü)
