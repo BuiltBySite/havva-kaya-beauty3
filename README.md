@@ -5,6 +5,7 @@ Havva Kaya için tek dosyalık statik web sitesi. Sanat felsefesi: Holistik Real
 ## Dosyalar
 - `index.html` – sitenin tamamı (görseller içine gömülü)
 - `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` – site ikonları
+- `img/` – uygulama görselleri ve Havva Kaya fotoğrafları
 - `og-image.jpg` – sosyal medya önizleme görseli (1200×630)
 - `site.webmanifest`
 
